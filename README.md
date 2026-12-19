@@ -1,21 +1,9 @@
-# CODSOFT Task 1 — Personal Portfolio
+# CODSOFT — Internship Tasks
 
-A professional portfolio website showcasing skills, education, projects, and certifications.
+This repository contains internship tasks . The tasks are organized under the `tasks/` folder so each assignment is easy to find and review.
 
-## Files
+Structure
 
-- `index.html` — Portfolio page
-- `styles.css` — Styles for the portfolio
-
-## Technologies Used
-
-- HTML5
-- CSS3
-- Responsive Web Design
-
-## Features
-
-- Professional layout with sections for About, Education, Skills, Projects, and Contact
-- Responsive design for mobile and desktop
-- Clean and modern UI
-- Accessibility features (skip links, focus states)
+- tasks/level-1-portfolio — Level 1: Personal portfolio (HTML & CSS)
+- tasks/level-2-landing — Level 2: Landing page (HTML & CSS)
+- tasks/level-3-calculator — Level 3: Calculator (HTML, CSS, JS)
